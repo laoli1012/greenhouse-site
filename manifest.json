@@ -1,0 +1,210 @@
+[
+ {
+  "key": "beam",
+  "w": 1544,
+  "h": 1353,
+  "png": 49245,
+  "webp_lossless": 10284,
+  "pixel_identical": true
+ },
+ {
+  "key": "change",
+  "w": 1424,
+  "h": 417,
+  "png": 45649,
+  "webp_lossless": 15372,
+  "pixel_identical": true
+ },
+ {
+  "key": "connect",
+  "w": 2814,
+  "h": 2044,
+  "png": 328906,
+  "webp_lossless": 93082,
+  "pixel_identical": true
+ },
+ {
+  "key": "dr",
+  "w": 1904,
+  "h": 731,
+  "png": 54956,
+  "webp_lossless": 17958,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwBase",
+  "w": 2154,
+  "h": 1810,
+  "png": 244577,
+  "webp_lossless": 46866,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwBr",
+  "w": 1554,
+  "h": 1412,
+  "png": 65840,
+  "webp_lossless": 13616,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwCols",
+  "w": 1524,
+  "h": 1334,
+  "png": 114083,
+  "webp_lossless": 17438,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwFan",
+  "w": 2054,
+  "h": 438,
+  "png": 36759,
+  "webp_lossless": 13968,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwOut",
+  "w": 1624,
+  "h": 1416,
+  "png": 83855,
+  "webp_lossless": 23172,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwPlan",
+  "w": 1914,
+  "h": 1767,
+  "png": 98993,
+  "webp_lossless": 24466,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwSec",
+  "w": 2824,
+  "h": 1211,
+  "png": 114263,
+  "webp_lossless": 25556,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwShade",
+  "w": 1624,
+  "h": 1396,
+  "png": 66183,
+  "webp_lossless": 13248,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwSite",
+  "w": 1584,
+  "h": 1618,
+  "png": 828745,
+  "webp_lossless": 148250,
+  "pixel_identical": true
+ },
+ {
+  "key": "dwSk",
+  "w": 1954,
+  "h": 462,
+  "png": 64527,
+  "webp_lossless": 20058,
+  "pixel_identical": true
+ },
+ {
+  "key": "elev",
+  "w": 1764,
+  "h": 1643,
+  "png": 131531,
+  "webp_lossless": 31820,
+  "pixel_identical": true
+ },
+ {
+  "key": "fans",
+  "w": 1604,
+  "h": 1563,
+  "png": 66559,
+  "webp_lossless": 17082,
+  "pixel_identical": true
+ },
+ {
+  "key": "fbase",
+  "w": 774,
+  "h": 1955,
+  "png": 121421,
+  "webp_lossless": 27256,
+  "pixel_identical": true
+ },
+ {
+  "key": "frame",
+  "w": 1524,
+  "h": 1344,
+  "png": 70988,
+  "webp_lossless": 14370,
+  "pixel_identical": true
+ },
+ {
+  "key": "inside",
+  "w": 1624,
+  "h": 1426,
+  "png": 48289,
+  "webp_lossless": 11412,
+  "pixel_identical": true
+ },
+ {
+  "key": "notes",
+  "w": 1754,
+  "h": 1827,
+  "png": 626481,
+  "webp_lossless": 149616,
+  "pixel_identical": true
+ },
+ {
+  "key": "roof",
+  "w": 1704,
+  "h": 1382,
+  "png": 132462,
+  "webp_lossless": 28398,
+  "pixel_identical": true
+ },
+ {
+  "key": "shade",
+  "w": 1534,
+  "h": 1334,
+  "png": 71079,
+  "webp_lossless": 17218,
+  "pixel_identical": true
+ },
+ {
+  "key": "sides",
+  "w": 1964,
+  "h": 1428,
+  "png": 108471,
+  "webp_lossless": 21490,
+  "pixel_identical": true
+ },
+ {
+  "key": "stel",
+  "w": 1714,
+  "h": 1445,
+  "png": 150144,
+  "webp_lossless": 34422,
+  "pixel_identical": true
+ },
+ {
+  "key": "tank",
+  "w": 855,
+  "h": 1205,
+  "png": 65133,
+  "webp_lossless": 17838,
+  "pixel_identical": true
+ },
+ {
+  "key": "top",
+  "w": 1624,
+  "h": 1426,
+  "png": 55163,
+  "webp_lossless": 12470,
+  "pixel_identical": true
+ }
+]
