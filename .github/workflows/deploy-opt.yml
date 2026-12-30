@@ -1,0 +1,37 @@
+name: deploy-opt
+on:
+  push:
+    paths: [".github/workflows/deploy-opt.yml"]
+permissions:
+  contents: write
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unzip and replace site
+        run: |
+          set -e
+          rm -rf /tmp/opt && mkdir -p /tmp/opt
+          unzip -q -o greenhouse-site-opt.zip -d /tmp/opt
+          find /tmp/opt -maxdepth 2 | head -n 100
+          SRC=/tmp/opt
+          if [ ! -f "$SRC/index.html" ]; then SRC=$(dirname "$(find /tmp/opt -maxdepth 3 -name index.html | head -n1)"); fi
+          echo "SRC=$SRC"
+          test -f "$SRC/index.html" && test -d "$SRC/preview" && test -d "$SRC/drawings" && test -f "$SRC/manifest.json"
+          ls "$SRC/preview" | wc -l
+          ls "$SRC/drawings" | wc -l
+          ls -lh "$SRC/index.html"
+          rm -rf preview drawings
+          cp "$SRC/index.html" index.html
+          cp -r "$SRC/preview" preview
+          cp -r "$SRC/drawings" drawings
+          cp "$SRC/manifest.json" manifest.json
+          rm -f greenhouse-site-opt.zip
+          rm -f .github/workflows/deploy-opt.yml
+          git config user.name "laoli1012"
+          git config user.email "laoli1012@users.noreply.github.com"
+          git add -A index.html preview drawings manifest.json greenhouse-site-opt.zip .github/workflows/deploy-opt.yml
+          git status --short
+          git commit -m "上线 V13 优化版：图纸懒加载，首屏减负 73%"
+          git push
